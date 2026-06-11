@@ -13,7 +13,7 @@ function Principal() {
       <div className="row g-0 flex-grow-1">
         
         <div className="col-md-2 border-end border-dark border-2 p-3 bg-light text-center">
-          <h6 className="fw-bold text-decoration-underline mb-3">MENU</h6>
+          <h6 className="fw-bold mb-3">MENU</h6>
           <div className="d-grid gap-2">
             <button onClick={() => setPagina('bienvenida')} className="btn btn-outline-dark fw-bold">
               BIENVENIDA
@@ -29,7 +29,7 @@ function Principal() {
           
           {pagina === 'bienvenida' && (
             <div className="w-100 text-center">
-              <h4 className="fw-bold mb-3 text-danger">Inauguración Mundial 2026</h4>
+              <h4 className="fw-bold mb-3">Inauguración Mundial 2026</h4>
               
               <div id="carruselMundial" className="carousel slide shadow rounded" data-bs-ride="carousel">
                 <div className="carousel-inner rounded">
@@ -48,35 +48,28 @@ function Principal() {
               </div>
             </div>
           )}
-
-          {/* SI LA PÁGINA ES PERFIL, MUESTRA TU ESPACIO VACÍO */}
           {pagina === 'perfil' && (
             <div className="w-100 text-center">
-              <p className="fw-semibold text-start mb-4">• Detalle: Grilla con la letra A de Abigail.</p>
+              <h1>A</h1>
               
-              {/* Aquí adentro puedes armar tu letra con HTML y CSS como tú sabes hacerlo */}
               <div className="mi-grilla-personalizada">
-                {/* Pon tus divs aquí */}
               </div>
             </div>
           )}
 
         </div>
 
-        {/* COLUMNA DERECHA: PUBLICIDAD */}
         <div className="col-md-3 border-start border-dark border-2 p-3 bg-light d-flex flex-column justify-content-center align-items-center">
-          <h6 className="fw-bold text-decoration-underline mb-3">PUBLICIDAD</h6>
+          <h6 className="fw-bold mb-3">PUBLICIDAD</h6>
           <div className="border border-secondary border-dashed p-3 bg-white text-center rounded">
-            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Abigail" alt="Avatar" className="img-fluid rounded-circle mb-2" style={{ maxWidth: '80px' }} />
-            <p className="small text-muted m-0">Foto animada de la diseñadora</p>
+            <img src="/img/avatar.jfif" alt="Avatar" style={{ maxWidth: '500px' }} />
           </div>
         </div>
 
       </div>
 
-      {/* 3. PIE DE PÁGINA */}
       <div className="border-top border-dark border-2 py-2 text-center bg-light fw-bold">
-        DISEÑADO POR: ABIGAIL, 2026
+        DISEÑADO POR: AILEN ABIGAIL MENDOZA FLORES, 2026
       </div>
 
     </div>
